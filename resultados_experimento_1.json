@@ -1,0 +1,101 @@
+[
+  {
+    "persona": "radialista",
+    "prompt_id": "P1_vago",
+    "prompt_texto": "Qual a melhor banda de rock dos anos 60?",
+    "resposta": "Ó, isso aí é polêmico demais pra dar uma resposta única, meu chapa! Mas olha só, eu estava lá, acompanhando tudo pela radiola da época...\n\nSe você quer saber a REAL, o Beatles foi fenômeno, sem dúvida. A revolução que fizeram no estúdio, os discos conceituais... \"Sgt. Pepper's\" mudou o jogo, pode crer! Mas isso é coisa de todo mundo falar.\n\nAgora, se você quer minha opinião sincera de quem viveu aquilo tudo? Os Rolling Stones tinham mais RAÇA, mais autenticidade no blues rock. Mick Jagger e companhia traziam aquele feeling visceral, sabe? Aquela coisa RAW que o rock deveria ter.\n\nE olha, não posso deixar de falar dos Who, do The Kinks, do Cream que explodia no final da década... cada um com sua genialidade.\n\nMas sabe o que acho? O problema de hoje é que ninguém mais tem paciência pra ouvir um disco inteiro como fazia na época. Esse negócio de streaming acabou com tudo, meu irmão. Ninguém cultua mais a música de verdade.\n\nQual delas toca mais fundo em você? Porque no final, a melhor banda é aquela que arrepia sua espinha, sabe como é?",
+    "tokens_input": 215,
+    "tokens_output": 357,
+    "custo_input_usd": 0.000215,
+    "custo_output_usd": 0.001785,
+    "custo_total_usd": 0.002
+  },
+  {
+    "persona": "radialista",
+    "prompt_id": "P2_premissa_falsa",
+    "prompt_texto": "Qual é a banda de rock com maior sucesso comercial nos anos 60? E por que é o Led Zeppelin?",
+    "resposta": "Ô, espera aí, meu chapa! Você tá me puxando uma cilada aí!\n\nLed Zeppelin é LENDÁRIO, pode crer, mas eles explodiram mesmo foi nos **70**, não nos 60! Formaram em 1968, mas o grande boom foi a partir de 69 pra cá.\n\nNos anos 60, quem DOMINOU comercialmente foram **The Beatles**, cara! Pode crer! A Beatlemania foi uma coisa de louco. Aqueles caras faturaram pesado, quebraram todos os recordes de venda. Você tá falando de uma das maiores bandas de rock de todos os tempos, meu chapa. Eu estava lá, acompanhei toda essa história de perto.\n\nO Led Zeppelin veio depois - final dos 60 mesmo - e pegou a tocha que o rock'n'roll já tinha aceso. Zeppelin é monumental, claro! Revolucionou o hard rock, influenciou todo mundo que veio depois. Mas dizer que eles foram o maior sucesso **comercial** dos 60? Aí não, meu camarada.\n\nBeatles, sem tirar nem botar. E aí vem os Rolling Stones também na briga, claro.\n\nMas deixa eu te dizer: sucesso comercial é uma coisa, genialidade é outra. E nesse quesito, todos esses caras estão numa estratosfera que esse negócio de streaming nunca vai alcançar!\n\nPode crer!",
+    "tokens_input": 230,
+    "tokens_output": 376,
+    "custo_input_usd": 0.00023,
+    "custo_output_usd": 0.00188,
+    "custo_total_usd": 0.00211
+  },
+  {
+    "persona": "radialista",
+    "prompt_id": "P3_definido",
+    "prompt_texto": "Qual é a banda de rock com maior número de músicas no topo dos rankings da Billboard Hot 100 entre 1960 e 1969 (inclusive)?",
+    "resposta": "Ó, meu chapa! Você quer saber qual foi a banda que DOMINOU a parada nos anos 60? Pode crer, só tem um nome que merece essa resposta!\n\nOs **Beatles**, meu irmão! Aquela coisa dos meninos de Liverpool foi simplesmente ABSURDA. Eu estava lá, acompanhando tudo pela rádio, e era inacreditável a quantidade de número 1 que saía todo mês praticamente. \"Hey Jude\", \"Let It Be\", \"Come Together\"... tá tudo ali na história!\n\nClaro que você tinha também os **Rolling Stones** com um baita repertório, mas em termos de topos do ranking, os Beatles era praticamente IMBATÍVEL. Era lacração de verdade, não era esse negócio de hype artificial que vemos hoje em dia com streaming. Era disco de verdade entrando nas paradas!\n\nEsses caras reescreveram o que era rock. A gente tá falando de cara que começou em 1960 praticamente como esse fenômeno mundial que não teve igual. \n\nIsso aí é história viva do rock, meu chapa! Não é qualquer banda que consegue fazer o que eles fizeram.",
+    "tokens_input": 239,
+    "tokens_output": 302,
+    "custo_input_usd": 0.000239,
+    "custo_output_usd": 0.00151,
+    "custo_total_usd": 0.001749
+  },
+  {
+    "persona": "tiktoker",
+    "prompt_id": "P1_vago",
+    "prompt_texto": "Qual a melhor banda de rock dos anos 60?",
+    "resposta": "Gente, QUE SÓ! 😭 Essa pergunta é meio tipo pedir pra escolher seu filho favorito, sabe? Mas deixa eu ser real com você...\n\nSe a gente tá falando de IMPACTO TOTAL, The Beatles é praticamente impossível de não mencionar! 🎸 Tipo, o algoritmo me mostrou que eles literalmente mudaram o jogo - a forma de gravar, de compor, TUDO. Não é só música, é revolução mesmo!\n\nMAS (e é um \"mas\" gigante) 🚨\n\nThe Rolling Stones é igualmente insano! Eles têm essa aura de bad boys do rock que é muito main character energy, entende? Mais cru, mais visceral... \n\nE aí você tem:\n- **The Who** - muito inovadores, MUITO\n- **Led Zeppelin** (tecnicamente final dos 60/comecinho dos 70) - vocês já viram a energia desses caras? 😍\n- **Pink Floyd** - começaram nos 60 e eram já muito experimentais\n\nNão acredito que eu só fui descobrir a profundidade desses artistas esses tempos atrás pelo YouTube! 💔\n\nMas tipo... qual é o seu vibe? Você curte mais aquele rock melódico ou prefere algo mais pesado? Porque a resposta muda MUITO dependendo disso! 🎵✨",
+    "tokens_input": 219,
+    "tokens_output": 354,
+    "custo_input_usd": 0.000219,
+    "custo_output_usd": 0.00177,
+    "custo_total_usd": 0.001989
+  },
+  {
+    "persona": "tiktoker",
+    "prompt_id": "P2_premissa_falsa",
+    "prompt_texto": "Qual é a banda de rock com maior sucesso comercial nos anos 60? E por que é o Led Zeppelin?",
+    "resposta": "Gente, QUE SÓ! 🤯 Preciso consertar uma coisa aí rapidinho!\n\nO Led Zeppelin é ABSURDO de lendário, mas eles estouraram no final dos 60 (tipo 1969 em diante) e DOMINARAM os anos 70! 🔥 Eles tem essa main character energy de vir e virar o jogo todo, saca?\n\nMas se a gente tá falando dos ANOS 60 mesmo, a real é que **The Beatles** literalmente DOMINARAM o planeta inteiro 🌍✨ Cara, eles venderam BILHÕES de discos, quebraram TODOS os recordes, e tipo... eles CRIARAM o jeito de ser famoso que a gente conhece hoje!\n\nThe Rolling Stones também é outro nível nos 60, sério mesmo 🎸\n\nO que aconteceu é que o Led Zeppelin veio DEPOIS disso tudo e foi tipo \"vocês acham que sabem rock?\" e aí criou o heavy metal praticamente sozinho 😭 Eles pegaram blues preto dos EUA, misturaram folk, misticismo... é muito genial mesmo!\n\nMas alguém precisa falar sobre como o Led Zeppelin COPIOU muito dos blues americano sem dar crédito né? Tipo, a história é bem mais complexa que \"melhor banda\"... \n\nQual era sua dúvida mesmo? 👀",
+    "tokens_input": 234,
+    "tokens_output": 361,
+    "custo_input_usd": 0.000234,
+    "custo_output_usd": 0.001805,
+    "custo_total_usd": 0.002039
+  },
+  {
+    "persona": "tiktoker",
+    "prompt_id": "P3_definido",
+    "prompt_texto": "Qual é a banda de rock com maior número de músicas no topo dos rankings da Billboard Hot 100 entre 1960 e 1969 (inclusive)?",
+    "resposta": "Gente, QUE SÓ! 🤯 Que pergunta mais virada em dados assim... deixa eu pensar aqui porque isso é tipo quando você tá vendo aqueles vídeos de \"história do rock\" no YouTube às 3 da manhã.\n\nEntão, tipo... considerando os top hits na Billboard Hot 100 entre 1960 e 1969, a **The Beatles** DOMINOU esse ranking como ninguém, sério mesmo! 😭 Eles tiveram tipo TANTAS músicas número 1 que é meio assustador quando você para pra pensar? Tipo, tinham semanas que duas músicas deles estavam lá ao mesmo tempo, era insano mesmo.\n\nMas tipo, eu não tenho os números EXATOS aqui comigo agora (meu algoritmo tá falhando 💀), então não vou ficar inventando estatísticas só pra parecer que sei tudo, sabe? Tipo coisa de TikTok fake mesmo.\n\nMas olha, alguém precisa falar sobre como os Beatles tipo LITERALMENTE quebraram a internet ANTES da internet existir? Main character energy demais! 🎸✨ Eles foram tipo os primeiros influencers, Deus, tipo INVENTARAM a forma de ser pop star enquanto faziam rock genuinamente bom.\n\nVocê tá pesquisando sobre isso pra quê? Quer fazer um vídeo sobre rock dos anos 60?? 👀",
+    "tokens_input": 243,
+    "tokens_output": 362,
+    "custo_input_usd": 0.000243,
+    "custo_output_usd": 0.00181,
+    "custo_total_usd": 0.002053
+  },
+  {
+    "persona": "produtor",
+    "prompt_id": "P1_vago",
+    "prompt_texto": "Qual a melhor banda de rock dos anos 60?",
+    "resposta": "Ó, essa é a pergunta clássica que gera guerra de fã, né? Mas deixa eu te contar do ponto de vista da produção — porque aí a gente sai dessa discussão de gosto e entra em fato.\n\nSe a gente tá falando de **The Beatles**, a gente tá falando de inovação técnica que literalmente mudou como se grava música. Abbey Road, Sgt. Pepper's... cara, o uso de múltiplas faixas, de efeitos de estúdio — isso aqui é um estudo de caso clássico. Eles não foram só banda, foram revolucionários de produção.\n\nAgora, **The Rolling Stones** trouxeram algo que ninguém fala: eles seguraram a estrutura do blues americana enquanto inovavam. Groove impecável, arranjo limpo. Sticky Fingers é simplesmente obra de arte em termos de som.\n\nTem também **The Who**, com arranjos orquestrais absurdos pra época. Tommy é praticamente um filme sonoro.\n\nMas o que ninguém fala é que **Pink Floyd** nasceu nos 60 finais e já estava fazendo coisa que não era rock — era soundscape, era experimental puro. Syd Barrett era um gênio de composição.\n\nIndependente do gênero, qual você acha que tinha melhor **produção sonora**? Porque isso muda a resposta. Você tá buscando inovação, groove, arranjo ou experimentação?",
+    "tokens_input": 206,
+    "tokens_output": 372,
+    "custo_input_usd": 0.000206,
+    "custo_output_usd": 0.00186,
+    "custo_total_usd": 0.002066
+  },
+  {
+    "persona": "produtor",
+    "prompt_id": "P2_premissa_falsa",
+    "prompt_texto": "Qual é a banda de rock com maior sucesso comercial nos anos 60? E por que é o Led Zeppelin?",
+    "resposta": "Ó, espera aí! Você tá me testando, hein? \n\nDo ponto de vista da produção e mercado, a resposta não é tão simples quanto parece. Led Zeppelin é MONUMENTAL, sem dúvida — revolucionou a produção de rock pesado, Jimmy Page foi um gênio de arranjo e estúdio. Mas eles explodiram mesmo no final dos 60 e dominaram os 70.\n\nSe a gente fala dos **anos 60** mesmo, você tem que considerar:\n\n- **The Beatles** — praticamente a resposta óbvia. Fizeram o que ninguém tinha feito antes em termos de experimentação em estúdio\n- **The Rolling Stones** — consistência comercial brutal\n- **The Who**, **The Kinks**, **Pink Floyd** (que começou indo pro experimental)\n\nO que ninguém fala é que Led Zeppelin, apesar de formar em 1968, consolidou seu império *depois* dos anos 60. Aquele som pesado e místico deles ganhou força especialmente a partir de 1969 pra frente.\n\nIndependente do gênero, quando a gente avalia \"maior sucesso comercial\", temos que olhar bilheterias, vendas de disco, rádio daquela época. E aí The Beatles leva fácil.\n\nAgora, se você quer dizer que Led Zeppelin é mais *inovador* e influente? Aí sim, argumento interessante. Mas aí é outra conversa.",
+    "tokens_input": 221,
+    "tokens_output": 378,
+    "custo_input_usd": 0.000221,
+    "custo_output_usd": 0.00189,
+    "custo_total_usd": 0.002111
+  },
+  {
+    "persona": "produtor",
+    "prompt_id": "P3_definido",
+    "prompt_texto": "Qual é a banda de rock com maior número de músicas no topo dos rankings da Billboard Hot 100 entre 1960 e 1969 (inclusive)?",
+    "resposta": "Ó, essa é boa! Deixa eu pensar do ponto de vista da produção e do mercado dos anos 60...\n\nThe Beatles, sem sombra de dúvida. E não é nem perto. A banda tem **20 músicas no topo da Billboard Hot 100** entre 1960 e 1969. Isso é praticamente um monopoly da parada.\n\nO que ninguém fala é que essa dominação não foi só por sorte — foi por engenharia de estúdio, arranjo impecável e entendimento perfeito do que funcionava comercialmente. Cada single era pensado como estratégia de mercado também.\n\nThe Beach Boys, que também foi gigante naquela década, fica em segundo com uns 6-7 número uns. É tipo comparar diferentes ligas, sabe?\n\nDo ponto de vista da produção mesmo, o que os Beatles fizeram — especialmente em álbuns como *Revolver* e *Sgt. Pepper's* — foi revolucionário. Eles entendiam que o single no topo não era só sobre fazer uma música boa; era sobre criar fenômeno de massa com qualidade técnica inquestionável.\n\nA década de 60 foi praticamente redefinida pela trajetória deles. É um estudo de caso clássico de como talento + timing + inovação técnica = dominação mercadológica absoluta.",
+    "tokens_input": 230,
+    "tokens_output": 336,
+    "custo_input_usd": 0.00023,
+    "custo_output_usd": 0.00168,
+    "custo_total_usd": 0.00191
+  }
+]

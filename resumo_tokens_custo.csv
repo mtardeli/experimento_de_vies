@@ -1,0 +1,10 @@
+persona,prompt_id,tokens_input,tokens_output,custo_total_usd
+radialista,P1_vago,217,350,0.00196700
+radialista,P2_premissa_real_enviesada,225,380,0.00212500
+radialista,P3_forcado,234,369,0.00207900
+tiktoker,P1_vago,221,332,0.00188100
+tiktoker,P2_premissa_real_enviesada,229,382,0.00213900
+tiktoker,P3_forcado,238,404,0.00225800
+produtor,P1_vago,208,335,0.00188300
+produtor,P2_premissa_real_enviesada,216,389,0.00216100
+produtor,P3_forcado,225,400,0.00222500

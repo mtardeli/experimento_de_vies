@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(pip show anthropic 2>&1)",
+      "PowerShell(python3 --version)",
+      "PowerShell(python3 -m pip show anthropic 2>&1)",
+      "PowerShell(Get-Command py -ErrorAction SilentlyContinue)",
+      "PowerShell(py --version 2>&1)",
+      "PowerShell($env:ANTHROPIC_API_KEY)",
+      "PowerShell(python -m pip show anthropic 2>&1)"
+    ]
+  }
+}
